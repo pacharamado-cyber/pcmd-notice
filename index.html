@@ -1,1 +1,196 @@
-<p>pCMD for MZ の配布ページ（準備中）</p>
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pCMD for MZ</title>
+<meta name="description" content="RPG制作のノウハウをまとめた本を、RPGツクールMZの横で読める制作支援アプリです。WindowsとMacで使えます。">
+<link rel="icon" href="icon.png">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --surface: #fdf2f6;
+    --text: #1f1a1c;
+    --muted: #5c5357;
+    --line: #e7d9df;
+    --accent: #b1003c;
+    --button: #c2185b;
+    --button-text: #ffffff;
+    --focus: #1a56db;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #17131a;
+      --surface: #241c24;
+      --text: #f3ecef;
+      --muted: #c4b8be;
+      --line: #3d3139;
+      --accent: #ff8ab0;
+      --button: #ff8ab0;
+      --button-text: #2a0614;
+      --focus: #8ab4ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { text-autospace: normal; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+    font-size: 1rem;
+    line-height: 1.8;
+  }
+  main { max-width: 46rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  a { color: var(--accent); text-underline-offset: 0.2em; }
+  a:focus-visible, .button:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+  h1, h2, h3 { line-height: 1.4; }
+  h2 { margin-top: 3rem; padding-bottom: 0.4rem; border-bottom: 2px solid var(--line); font-size: 1.4rem; }
+  h3 { margin-top: 1.75rem; font-size: 1.1rem; }
+  .hero { display: flex; gap: 1.5rem; align-items: center; }
+  .hero img { width: 6rem; height: 6rem; flex: none; }
+  .hero h1 { margin: 0; font-size: 2rem; }
+  .hero p { margin: 0.25rem 0 0; color: var(--muted); }
+  .lead { margin-top: 2rem; font-size: 1.15rem; }
+  .features { padding-left: 1.25rem; }
+  .features li { margin: 0.4rem 0; }
+  .downloads { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); margin-top: 1rem; }
+  .download { padding: 1.25rem; background: var(--surface); border: 1px solid var(--line); border-radius: 0.75rem; }
+  .download h3 { margin: 0 0 0.25rem; }
+  .download p { margin: 0 0 1rem; color: var(--muted); font-size: 0.95rem; }
+  .button {
+    display: inline-block; padding: 0.6rem 1.25rem; border-radius: 0.5rem;
+    background: var(--button); color: var(--button-text);
+    font-weight: 700; font-size: 1.15rem; text-decoration: none;
+  }
+  .note { padding: 1rem 1.25rem; background: var(--surface); border-left: 4px solid var(--accent); border-radius: 0.25rem; }
+  ol li, ul li { margin: 0.3rem 0; }
+  table { width: 100%; border-collapse: collapse; margin-top: 0.75rem; }
+  th, td { padding: 0.5rem 0.75rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+  th { background: var(--surface); }
+  .changelog h3 { margin-top: 1rem; }
+  .screenshot { margin: 2rem 0; }
+  .screenshot img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 0.25rem; }
+  footer { margin-top: 3.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
+  footer p { margin: 0.3rem 0; }
+  @media (max-width: 30rem) {
+    .hero { flex-direction: column; align-items: flex-start; }
+  }
+  @media (forced-colors: active) {
+    .button { border: 2px solid ButtonText; }
+    .note { border-left-color: CanvasText; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <img src="icon.png" alt="" width="96" height="96">
+    <div>
+      <h1>pCMD for MZ</h1>
+      <p>RPGツクールMZの制作支援アプリ（Windows・Mac）</p>
+    </div>
+  </header>
+
+  <p class="lead">「RPGツクールMZの使い方が分からない」「バランスが取れた遊びやすいゲームを作りたいけど正解が分からない」と悩んだ事はありませんか？<br>
+  そんなあなたのための、RPG制作のノウハウをまとめた制作支援アプリです。</p>
+
+  <h2>できること</h2>
+  <ul class="features">
+    <li>ノウハウをまとめた本をカテゴリごとに提供しています。（最初は2冊の本を提供。どんどん増やしていくのでお楽しみに！）</li>
+    <li>ゲームを制作しながら本を参照しやすくするために、ウィンドウの「前面固定」機能を搭載しています。</li>
+    <li>暗い部屋でも目に優しい「夜間モード」を搭載しています。</li>
+    <li>読んでいるページを自動記憶するので、アプリを閉じてもそのページから再開できます。</li>
+    <li>お気に入りのページにブックマークを付けておけます。必要な時にすぐにアクセスできます。</li>
+  </ul>
+
+  <figure class="screenshot">
+    <img src="screenshot.png" alt="pCMD for MZの画面。左に「RPGツクールMZ 非公式マニュアル」の目次、右に章「ボス戦を作る」の節「ボスの敵グループを作る」の本文と、RPGツクールMZのデータベースの画面の図が表示されています。上には「戻る」「本の一覧」「目次」「検索」「前面固定」のボタンが並んでいます。" width="1440" height="846">
+  </figure>
+
+  <h2 id="download">ダウンロード</h2>
+  <p>最新のバージョンは<strong>1.0.0</strong>です（公開日: 2026年12月19日）。無料で使えます。</p>
+  <div class="downloads">
+    <section class="download" aria-labelledby="dl-win">
+      <h3 id="dl-win">Windows</h3>
+      <p>Windows 10・11の64ビット版</p>
+      <a class="button" href="https://github.com/pacharamado-cyber/pcmd-notice/releases/download/v1.0.0/pCMD-for-MZ-1.0.0-win-x64.zip">Windows用をダウンロード</a>
+    </section>
+    <section class="download" aria-labelledby="dl-mac">
+      <h3 id="dl-mac">Mac</h3>
+      <p>macOS 13（Ventura）以降の、Appleシリコン（M1以降）のMac。IntelのMacでは動きません。</p>
+      <a class="button" href="https://github.com/pacharamado-cyber/pcmd-notice/releases/download/v1.0.0/pCMD-for-MZ-1.0.0-mac-arm64.zip">Mac用をダウンロード</a>
+    </section>
+  </div>
+  <p>インストールは要りません。zipを展開すると、そのまま使えます。</p>
+
+  <h2 id="open">初めて開くとき</h2>
+  <p class="note">pCMD for MZは、個人で作っている無料のアプリです。費用のかかる署名をしていないため、初めて開くときに、WindowsやMacが警告を表示します。このページからダウンロードしたものであれば、次の手順で開けます。</p>
+
+  <h3>Windows</h3>
+  <ol>
+    <li>ダウンロードしたzipを右クリックし、「すべて展開」を選びます。</li>
+    <li>展開したフォルダの中の「pCMD for MZ」フォルダを開き、「pCMD for MZ.exe」をダブルクリックします。</li>
+    <li>「WindowsによってPCが保護されました」と表示されたときは、「詳細情報」を押します。</li>
+    <li>表示された「実行」を押します。</li>
+  </ol>
+  <p>次からは、「pCMD for MZ.exe」をダブルクリックするだけで開けます。</p>
+
+  <h3>Mac</h3>
+  <ol>
+    <li>ダウンロードしたzipをダブルクリックして展開します。</li>
+    <li>「pCMD for MZ.app」を「アプリケーション」フォルダに移します。</li>
+    <li>「pCMD for MZ.app」をダブルクリックします。開けないという警告が表示されたら、「完了」を押して閉じます。</li>
+    <li>アップルメニューから「システム設定」を開き、左の「プライバシーとセキュリティ」を押します。</li>
+    <li>右の「セキュリティ」の項目まで下に移り、「このまま開く」を押します。このボタンは、手順3から約1時間だけ表示されます。</li>
+    <li>もう一度表示された警告で「このまま開く」を押し、Macのログインパスワードを入れて「OK」を押します。</li>
+  </ol>
+  <p>次からは、「pCMD for MZ.app」をダブルクリックするだけで開けます。</p>
+
+  <h2 id="update">新しいバージョンにするとき</h2>
+  <p>新しいバージョンが出ると、アプリの中でお知らせします。このページから新しいzipをダウンロードし、古い「pCMD for MZ」と置き換えてください。</p>
+  <p>設定とブックマークは、アプリとは別の場所に保存しています。そのため、アプリを置き換えても残ります。</p>
+
+  <h2 id="network">通信について</h2>
+  <p>pCMD for MZは、新しいバージョンの確認にのみアクセスを行います。</p>
+  <table>
+    <tr><th scope="row">チェックするURL</th><td>https://pacharamado-cyber.github.io/pcmd-notice/notice.json</td></tr>
+    <tr><th scope="row">通信のタイミング</th><td>アプリを起動したときです。前に確かめてから24時間たっていないときは、確かめません。</td></tr>
+    <tr><th scope="row">止め方</th><td>アプリの設定で、「起動したときに、新しいバージョンを確かめる」をOFFにします。</td></tr>
+  </table>
+
+  <h2 id="books">入っている本</h2>
+  <table>
+    <tr><th scope="col">本</th><th scope="col">版</th><th scope="col">ライセンス</th></tr>
+    <tr><td>RPGはなぜ面白いのか</td><td>1.1.0</td><td>CC BY 4.0</td></tr>
+    <tr><td>RPGツクールMZ 非公式マニュアル</td><td>1.0.0</td><td>CC BY 4.0（画面の図を含む）</td></tr>
+  </table>
+  <p class="note">「RPGツクールMZ 非公式マニュアル」の画面の図は、RPGツクールMZのゲーム画面とエディタ画面です。©Gotcha Gotcha Games Inc./YOJI OJIMA 2020。Gotcha Gotcha Gamesの了承を得て、本文と同じCC BY 4.0で提供しています。</p>
+
+  <h2 id="changelog">更新履歴</h2>
+  <div class="changelog">
+    <h3>1.0.0（2026年12月19日）</h3>
+    <p>最初の公開です。</p>
+    <ul>
+      <li>同梱する本を読めるようにしました。目次、前の章・次の章、本の中のリンクで移れます。リンクで移った後は、「戻る」で元の場所へ戻れます。</li>
+      <li>すべての本、または今の本から、言葉を探せるようにしました。ひらがなとカタカナ、全角と半角、大文字と小文字は、同じ文字として探します。</li>
+      <li>節ごとにブックマークを付けられるようにしました。アプリを閉じても、最後に読んでいた場所から続きを読めます。</li>
+      <li>夜間モード、本文の文字の大きさ・行間・文字間隔の調整、ツクールMZより手前に出したままにする「前面固定」を入れました。</li>
+      <li>新しいバージョンが出たことを、アプリの中で知らせるようにしました。設定で止められます。</li>
+      <li>メニューの「ヘルプ」に、使い方の本、ショートカットキーの一覧、要望・不具合を送るリンク、配布ページを開くリンクを置きました。</li>
+    </ul>
+  </div>
+
+  <h2 id="feedback">要望・不具合</h2>
+  <p>要望や不具合は、<a href="https://forms.gle/r7UmUrr9fBz4f3tP7">要望・不具合を送るフォーム</a>から送ってください。アプリのメニューの「ヘルプ」の「要望・不具合を送る」からも開けます。</p>
+
+  <footer>
+    <p>本ソフトはRPGツクールMZの公式製品ではありません。</p>
+    <p>アプリ: MITライセンス。入っている本: CC BY 4.0。</p>
+    <p>作者: パッキャラマド</p>
+    <p>© 2026 パッキャラマド</p>
+  </footer>
+</main>
+</body>
+</html>
