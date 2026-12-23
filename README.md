@@ -4,4 +4,4 @@
 
 配布ページ: https://pacharamado-cyber.github.io/pcmd-notice/
 
-Releases の zip の中身は、zip に入っているライセンスに従います。アプリは MIT ライセンス、同梱の本は CC BY 4.0 です。「RPGツクールMZ 非公式マニュアル」の画面の図は、RPGツクールMZ のゲーム画面とエディタ画面です。©Gotcha Gotcha Games Inc./YOJI OJIMA 2020。Gotcha Gotcha Games の了承を得て、本文と同じ CC BY 4.0 で提供しています。
+Releases の zip の中身は、zip に入っているライセンスに従います。アプリは MIT ライセンス、同梱の本は CC BY 4.0 です。『はじめてのRPG制作』の画面の図は、RPGツクールMZ のゲーム画面とエディタ画面です。©Gotcha Gotcha Games Inc./YOJI OJIMA 2020。Gotcha Gotcha Games の了承を得て、本文と同じ CC BY 4.0 で提供しています。
