@@ -4,7 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>pCMD for MZ</title>
-<meta name="description" content="RPG制作のノウハウをまとめた本を、RPGツクールMZの横で読める制作支援アプリです。WindowsとMacで使えます。">
+<meta name="description" content="RPGツクールMZでゲームを作る人のための、制作ノウハウ本アプリです。戦闘バランス、マップ、シナリオなどの本6冊を、ツクールMZの横に並べて無料で読めます。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="pCMD for MZ">
+<meta property="og:description" content="RPGツクールMZでゲームを作る人のための、制作ノウハウ本アプリ。本6冊を無料で読めます。">
+<meta property="og:url" content="https://pacharamado-cyber.github.io/pcmd-notice/">
+<meta property="og:image" content="https://pacharamado-cyber.github.io/pcmd-notice/screenshot.png">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.png">
 <style>
   :root {
@@ -53,8 +59,14 @@
   .hero h1 { margin: 0; font-size: 2rem; }
   .hero p { margin: 0.25rem 0 0; color: var(--muted); }
   .lead { margin-top: 2rem; font-size: 1.15rem; }
-  .features { padding-left: 1.25rem; }
-  .features li { margin: 0.4rem 0; }
+  .cta { margin: 1.5rem 0 0; }
+  .cta-note { margin: 0.5rem 0 0; color: var(--muted); font-size: 0.95rem; }
+  .cards { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); margin: 1.25rem 0 0; padding: 0; list-style: none; }
+  .cards li { margin: 0; padding: 1rem 1.25rem; border: 1px solid var(--line); border-radius: 0.75rem; }
+  .cards h3 { margin: 0; font-size: 1.1rem; }
+  .cards p { margin: 0.4rem 0 0; }
+  .books li { background: var(--surface); }
+  .books .when { margin-top: 0; color: var(--accent); font-size: 0.95rem; font-weight: 700; }
   .downloads { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); margin-top: 1rem; }
   .download { padding: 1.25rem; background: var(--surface); border: 1px solid var(--line); border-radius: 0.75rem; }
   .download h3 { margin: 0 0 0.25rem; }
@@ -70,6 +82,9 @@
   th, td { padding: 0.5rem 0.75rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
   th { background: var(--surface); }
   .changelog h3 { margin-top: 1rem; }
+  details { margin-top: 1rem; border: 1px solid var(--line); border-radius: 0.5rem; padding: 0.75rem 1.25rem; }
+  summary { font-weight: 700; cursor: pointer; }
+  summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
   .screenshot { margin: 2rem 0; }
   .screenshot img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 0.25rem; }
   footer { margin-top: 3.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
@@ -89,44 +104,102 @@
     <img src="icon.png" alt="" width="96" height="96">
     <div>
       <h1>pCMD for MZ</h1>
-      <p>RPGツクールMZの制作支援アプリ（Windows・Mac）</p>
+      <p>RPGツクールMZでゲームを作る人のための、制作ノウハウ本アプリ</p>
     </div>
   </header>
 
-  <p class="lead">「RPGツクールMZの使い方が分からない」「バランスが取れた遊びやすいゲームを作りたいけど正解が分からない」と悩んだ事はありませんか？<br>
-  そんなあなたのための、RPG制作のノウハウをまとめた制作支援アプリです。</p>
-
-  <h2>できること</h2>
-  <ul class="features">
-    <li>ノウハウをまとめた本をカテゴリごとに提供しています。（今は6冊の本を提供。これからも増やしていくのでお楽しみに！）</li>
-    <li>ゲームを制作しながら本を参照しやすくするために、ウィンドウの「前面固定」機能を搭載しています。</li>
-    <li>暗い部屋でも目に優しい「夜間モード」を搭載しています。</li>
-    <li>読んでいるページを自動記憶するので、アプリを閉じてもそのページから再開できます。</li>
-    <li>お気に入りのページにブックマークを付けておけます。必要な時にすぐにアクセスできます。</li>
-  </ul>
+  <p class="lead">「戦闘のバランスが取れない」「マップが殺風景になる」「作りかけのまま止まっている」。<br>
+  ゲームを作っていて、こんなことに悩んでいませんか？</p>
+  <p>pCMD for MZは、ゲーム制作のノウハウをまとめた6冊の本を、ツクールMZの横に並べて読めるアプリです。知りたいことをその場で調べて、すぐに自分のゲームに生かせます。</p>
+  <p class="cta"><a class="button" href="#download">無料でダウンロード</a></p>
+  <p class="cta-note">Windows 11、macOS 27以降（Appleシリコン）に対応。インストールは不要です。</p>
 
   <figure class="screenshot">
-    <img src="screenshot.png" alt="pCMD for MZの画面。左に『はじめてのRPG制作』の目次、右に「第7章 ボス戦を作る」の節「ボスの敵グループを作る」の本文と、RPGツクールMZのデータベースの画面の図が表示されています。上には「戻る」「本の一覧」「目次」「検索」のボタンが並び、タイトルバーには前面固定のピンのボタンがあります。" width="1440" height="846">
+    <img src="screenshot.png" alt="pCMD for MZの画面。左に『はじめてのRPG制作』の目次、右に「第7章 ボス戦を作る」の節「ボスの敵グループを作る」の本文と、RPGツクールMZのデータベースの画面の図が表示されています。タイトルバーには「本の一覧」と本のタブ、前面固定のピンのボタンがあり、その下に「戻る」「目次」「検索」のボタンが並んでいます。" width="1440" height="846">
   </figure>
 
+  <h2 id="books">読める本</h2>
+  <p>悩みに合わせて選べる6冊です。すべて無料で、最後まで読めます。</p>
+  <ul class="cards books">
+    <li>
+      <p class="when">戦闘が簡単すぎる、難しすぎる</p>
+      <h3>戦闘バランス設計ガイド</h3>
+      <p>ダメージ計算式、成長、敵の強さ、お金の決め方を、手順と表で説明します。</p>
+    </li>
+    <li>
+      <p class="when">マップが殺風景になる、迷いやすい</p>
+      <h3>マップ構築ガイド</h3>
+      <p>ダンジョン、街、ワールドマップ、謎解きの設計の手順が分かります。</p>
+    </li>
+    <li>
+      <p class="when">物語がまとまらない、中盤がだれる</p>
+      <h3>シナリオ構築ガイド</h3>
+      <p>構成、登場人物、伏線、分岐の組み立て方から、イベントの作り方まで扱います。</p>
+    </li>
+    <li>
+      <p class="when">もっと面白いゲームにしたい</p>
+      <h3>RPGはなぜ面白いのか</h3>
+      <p>RPGが面白くなる理由を根拠とともに説明し、制作に生かす方法を紹介します。</p>
+    </li>
+    <li>
+      <p class="when">作りかけのまま止まっている</p>
+      <h3>制作進行ガイド</h3>
+      <p>規模の決め方、計画の立て方、続け方など、ゲームを完成させる方法をまとめました。</p>
+    </li>
+    <li>
+      <p class="when">使い方が分からない、うまく動かない</p>
+      <h3>はじめてのRPG制作</h3>
+      <p>ツクールMZの使い方、やりたいことの実現方法、困ったときの直し方を調べられます。</p>
+    </li>
+  </ul>
+
+  <h2 id="features">できること</h2>
+  <ul class="cards">
+    <li>
+      <h3>ツクールMZの横に置いて読める</h3>
+      <p>「前面固定」をONにすると、本がツクールMZの後ろに隠れません。手順を見ながら、そのまま作業を進められます。</p>
+    </li>
+    <li>
+      <h3>6冊をまとめて検索できる</h3>
+      <p>言葉を入れると、すべての本から該当するページを探せます。困ったときに、すぐ調べられます。</p>
+    </li>
+    <li>
+      <h3>移動中は、スマホで読める</h3>
+      <p>本をPDFかEPUBのファイルに書き出せます。スマホの読書アプリに入れれば、電車やバスの中でも読めます。</p>
+    </li>
+    <li>
+      <h3>複数の本を、切り替えながら読める</h3>
+      <p>リファレンスとチュートリアルなど、複数の本をタブで開いておけます。</p>
+    </li>
+    <li>
+      <h3>前回の続きから、すぐに読める</h3>
+      <p>読んでいたページは自動で記憶します。何度も見るページには、ブックマークを付けられます。</p>
+    </li>
+    <li>
+      <h3>夜でもまぶしさを抑えられる</h3>
+      <p>画面を暗い配色にする「夜間モード」があります。</p>
+    </li>
+  </ul>
+
   <h2 id="download">ダウンロード</h2>
-  <p>最新のバージョンは<strong>1.1.0</strong>です（公開日: 2026年12月23日）。無料で使えます。</p>
+  <p>最新のバージョンは<strong>2.0.0</strong>です（公開日: 2026年12月25日）。無料で使えます。</p>
   <div class="downloads">
     <section class="download" aria-labelledby="dl-win">
       <h3 id="dl-win">Windows</h3>
-      <p>Windows 10・11の64ビット版</p>
-      <a class="button" href="https://github.com/pacharamado-cyber/pcmd-notice/releases/download/v1.1.0/pCMD-for-MZ-1.1.0-win-x64.zip">Windows用をダウンロード</a>
+      <p>Windows 11の64ビット版</p>
+      <a class="button" href="https://github.com/pacharamado-cyber/pcmd-notice/releases/download/v2.0.0/pCMD-for-MZ-2.0.0-win-x64.zip">Windows用をダウンロード</a>
     </section>
     <section class="download" aria-labelledby="dl-mac">
       <h3 id="dl-mac">Mac</h3>
-      <p>macOS 13（Ventura）以降の、Appleシリコン（M1以降）のMac。IntelのMacでは動きません。</p>
-      <a class="button" href="https://github.com/pacharamado-cyber/pcmd-notice/releases/download/v1.1.0/pCMD-for-MZ-1.1.0-mac-arm64.zip">Mac用をダウンロード</a>
+      <p>macOS 27以降の、Appleシリコン（M1以降）のMac。IntelのMacでは動きません。</p>
+      <a class="button" href="https://github.com/pacharamado-cyber/pcmd-notice/releases/download/v2.0.0/pCMD-for-MZ-2.0.0-mac-arm64.zip">Mac用をダウンロード</a>
     </section>
   </div>
-  <p>インストールは要りません。zipを展開すると、そのまま使えます。</p>
+  <p>インストールは不要です。zipを展開すると、そのまま使えます。</p>
+  <p class="note">2.0.0から、対応するOSが変わりました。Windows 10と、macOS 26以前のMacでは、動作を保証しません。</p>
 
   <h2 id="open">初めて開くとき</h2>
-  <p class="note">pCMD for MZは、個人で作っている無料のアプリです。費用のかかる署名をしていないため、初めて開くときに、WindowsやMacが警告を表示します。このページからダウンロードしたものであれば、次の手順で開けます。</p>
+  <p class="note">pCMD for MZは、個人で作っている無料のアプリです。有料の電子署名を付けていないため、初めて開くときに、WindowsやMacの警告が表示されます。このページからダウンロードしたものは、次の手順で開けます。</p>
 
   <h3>Windows</h3>
   <ol>
@@ -149,18 +222,24 @@
   <p>次からは、「pCMD for MZ.app」をダブルクリックするだけで開けます。</p>
 
   <h2 id="update">新しいバージョンにするとき</h2>
-  <p>新しいバージョンが出ると、アプリの中でお知らせします。このページから新しいzipをダウンロードし、古い「pCMD for MZ」と置き換えてください。</p>
-  <p>設定とブックマークは、アプリとは別の場所に保存しています。そのため、アプリを置き換えても残ります。</p>
+  <p>新しいバージョンが公開されると、アプリの中でお知らせします。次の手順で置き換えてください。</p>
+  <ol>
+    <li>開いている「pCMD for MZ」を閉じます。</li>
+    <li>このページから新しいzipをダウンロードし、展開します。</li>
+    <li>古い「pCMD for MZ」を削除し、新しい「pCMD for MZ」を同じ場所に置きます。削除するのは、Windowsでは「pCMD for MZ」フォルダ、Macでは「pCMD for MZ.app」です。</li>
+  </ol>
+  <p>設定とブックマークは、アプリとは別の場所に保存しています。そのため、アプリを置き換えても残ります。1.1.0までの設定、ブックマーク、読んでいた場所は、2.0.0を初めて起動したときに、自動で引き継ぎます。</p>
+  <p>2.0.0では、一部のショートカットキーなどが変わりました。詳しくは、<a href="#changelog">更新履歴</a>をご覧ください。</p>
 
   <h2 id="network">通信について</h2>
-  <p>pCMD for MZは、新しいバージョンの確認にのみアクセスを行います。</p>
+  <p>pCMD for MZがインターネットに接続するのは、新しいバージョンがあるかを確認するときだけです。利用者の情報は送りません。</p>
   <table>
-    <tr><th scope="row">チェックするURL</th><td>https://pacharamado-cyber.github.io/pcmd-notice/notice.json</td></tr>
-    <tr><th scope="row">通信のタイミング</th><td>アプリを起動したときです。前に確かめてから24時間たっていないときは、確かめません。</td></tr>
+    <tr><th scope="row">接続先</th><td>https://pacharamado-cyber.github.io/pcmd-notice/notice.json</td></tr>
+    <tr><th scope="row">接続するとき</th><td>アプリを起動したときです。前回の確認から24時間以内のときは、接続しません。メニューの「新しいバージョンを確認」を選んだときにも接続します。</td></tr>
     <tr><th scope="row">止め方</th><td>アプリの設定で、「起動したときに、新しいバージョンを確かめる」をOFFにします。</td></tr>
   </table>
 
-  <h2 id="books">入っている本</h2>
+  <h2 id="license">本の版とライセンス</h2>
   <table>
     <tr><th scope="col">本</th><th scope="col">版</th><th scope="col">ライセンス</th></tr>
     <tr><td>はじめてのRPG制作</td><td>1.2.1</td><td>CC BY 4.0（画面の図を含む）</td></tr>
@@ -174,51 +253,93 @@
 
   <h2 id="changelog">更新履歴</h2>
   <div class="changelog">
-    <h3>1.1.0（2026年12月23日）</h3>
+    <h3>2.0.0（2026年12月25日）</h3>
+    <p>アプリケーション基盤を刷新しました。ダウンロードするzipの大きさは、1.1.0の約10分の1です。</p>
+    <h4>対応するOSの変更</h4>
+    <table>
+      <tr><th scope="col">OS</th><th scope="col">1.1.0</th><th scope="col">2.0.0</th></tr>
+      <tr><td>Windows</td><td>Windows 10・11の64ビット版</td><td>Windows 11の64ビット版</td></tr>
+      <tr><td>Mac</td><td>macOS 13以降の、Appleシリコン（M1以降）のMac</td><td>macOS 27以降の、Appleシリコン（M1以降）のMac</td></tr>
+    </table>
+    <p>これより前のOSでは、動作を保証しません。</p>
     <h4>新しくできること</h4>
     <ul>
-      <li>ツールバーと、その下の今の場所を隠して、本文を広く表示できるようにしました。メニューの「表示」の「ツールバーを表示」か、Ctrl+H（Macは⌥⌘T）で切り替えます。隠している間は、タイトルバーに本の名前と今の章を表示します。</li>
-      <li>本の一覧で、本ごとに「続きから読む」と「最初から読む」を選べるようにしました。続きの場所と、最後に読んだ本も分かります。</li>
-      <li>目次の一番上に、読んでいる本の題名を表示するようにしました。</li>
+      <li>複数の本を、タブで開いて切り替えられるようにしました。タブは並べ替えられます。次に起動したときも、開いていたタブが残ります。</li>
+      <li>本を1冊まるごと、PDFかEPUBのファイルに書き出せるようにしました。メニューの「ファイル」の「書き出す…」を使います。EPUBのファイルは、スマホの読書アプリで、文字の大きさを変えて読めます。</li>
+      <li>ブックマークの控え（バックアップ）を、1日1つ、新しいものから10個まで自動で残すようにしました。ブックマークのファイルが壊れたときは、控えから復元します。</li>
+      <li>アプリで起きたエラーの記録を、メニューの「ヘルプ」の「不具合の記録を表示」で見られるようにしました。不具合を知らせるときに、コピーして送れます。記録を自動で送ることはありません。</li>
     </ul>
-    <h4>場所が変わったもの</h4>
+    <h4>操作と表示の変更</h4>
     <table>
-      <tr><th scope="col">もの</th><th scope="col">1.0.0</th><th scope="col">1.1.0</th></tr>
-      <tr><td>メニュー（Windows）</td><td>ウィンドウの上に並んだ「ファイル」「編集」など</td><td>タイトルバーの左の、横線が3本のボタン。AltかF10でも開きます</td></tr>
-      <tr><td>「前面固定」</td><td>ツールバーの右</td><td>タイトルバーの右の、ピンのアイコン</td></tr>
-      <tr><td>「新しいバージョンがあります」</td><td>ツールバーの右</td><td>タイトルバーの右</td></tr>
-      <tr><td>本の「読む」</td><td>本ごとに1つ</td><td>「続きから読む」と「最初から読む」</td></tr>
-      <tr><td>一番上の「続きから読む」</td><td>本の一覧の一番上</td><td>本ごとの「続きから読む」。最後に読んだ本には印が付きます</td></tr>
-      <tr><td>「開発者ツール」</td><td>メニューの「表示」</td><td>メニューにはありません。F12（Macは⌥⌘I）で開きます</td></tr>
+      <tr><th scope="col">項目</th><th scope="col">1.1.0</th><th scope="col">2.0.0</th></tr>
+      <tr><td>「本の一覧」</td><td>ツールバーのボタン</td><td>タイトルバーの、タブの並びの左端</td></tr>
+      <tr><td>「目次」のキー</td><td>Ctrl+T（Macは⌘T）</td><td>Ctrl+L（Macは⌘L）</td></tr>
+      <tr><td>「前の章」「次の章」のキー</td><td>Ctrl+PageUp・Ctrl+PageDown（Macは⌥⌘←・⌥⌘→）</td><td>Ctrl+←・Ctrl+→（Macは⌥←・⌥→）</td></tr>
+      <tr><td>Macの⌘W</td><td>ウインドウを閉じる</td><td>タブを閉じる。ウインドウを閉じるキーは⇧⌘W</td></tr>
+      <tr><td>「戻る」</td><td>別の本へ移った後も、元の本へ戻る</td><td>同じ本の中だけで戻る。元の本へは、タブを押して戻る</td></tr>
+      <tr><td>ツールバーを隠している間の、本の名前と今の章</td><td>タイトルバーの真ん中</td><td>本の名前はタブ、今の章は、タブにポインターを乗せたときの表示と目次</td></tr>
+      <tr><td>「縮小」</td><td>100%より小さくできる</td><td>100%より小さくできない</td></tr>
+      <tr><td>「開発者ツール」</td><td>F12（Macは⌥⌘I）</td><td>廃止。代わりに「不具合の記録を表示」を使う</td></tr>
+      <tr><td>設定とブックマークの置き場所</td><td>「pCMD for MZ」のフォルダ</td><td>「Pacharamado」の中の「pCMD for MZ」のフォルダ</td></tr>
     </table>
-    <h4>見た目</h4>
-    <ul>
-      <li>本の一覧を、表紙を並べた本棚の見た目にしました。表紙を押しても、本を開けます。</li>
-      <li>ボタンやリンクの色を、アプリのアイコンと同じ赤に変えました。</li>
-      <li>目次とブックマークの一覧の背景を、本文より少し濃くしました。</li>
-      <li>ボタンの名前の表示を、ボタンのすぐ下に出すようにしました。</li>
-    </ul>
+    <p>1.1.0までの設定、ブックマーク、読んでいた場所は、2.0.0を初めて起動したときに、自動で引き継ぎます。</p>
     <h4>同梱する本</h4>
-    <p>本を2冊から6冊に増やし、1.0.0に入っていた2冊を新しい版にしました。</p>
-    <ul>
-      <li>はじめてのRPG制作 1.2.1（「RPGツクールMZ 非公式マニュアル」から題名を変えました。RPGツクールMZの画面の図を含みます）</li>
-      <li>RPGはなぜ面白いのか 1.2.2</li>
-      <li>マップ構築ガイド 1.0.0（新しく入れた本）</li>
-      <li>シナリオ構築ガイド 1.0.0（新しく入れた本）</li>
-      <li>戦闘バランス設計ガイド 1.0.0（新しく入れた本）</li>
-      <li>制作進行ガイド 1.0.0（新しく入れた本）</li>
-    </ul>
-    <p>1.0.0の設定とブックマークは、そのまま使えます。</p>
-    <h3>1.0.0（2026年12月19日）</h3>
-    <p>最初の公開です。</p>
-    <ul>
-      <li>同梱する本を読めるようにしました。目次、前の章・次の章、本の中のリンクで移れます。リンクで移った後は、「戻る」で元の場所へ戻れます。</li>
-      <li>すべての本、または今の本から、言葉を探せるようにしました。ひらがなとカタカナ、全角と半角、大文字と小文字は、同じ文字として探します。</li>
-      <li>節ごとにブックマークを付けられるようにしました。アプリを閉じても、最後に読んでいた場所から続きを読めます。</li>
-      <li>夜間モード、本文の文字の大きさ・行間・文字間隔の調整、ツクールMZより手前に出したままにする「前面固定」を入れました。</li>
-      <li>新しいバージョンが出たことを、アプリの中で知らせるようにしました。設定で止められます。</li>
-      <li>メニューの「ヘルプ」に、使い方の本、ショートカットキーの一覧、要望・不具合を送るリンク、配布ページを開くリンクを置きました。</li>
-    </ul>
+    <p>1.1.0と同じ6冊です。版も変わっていません。</p>
+    <details>
+      <summary>1.1.0（2026年12月23日）</summary>
+      <h4>新しくできること</h4>
+      <ul>
+        <li>ツールバーと、その下にある現在のページの表示を隠して、本文を広く表示できるようにしました。メニューの「表示」の「ツールバーを表示」か、Ctrl+H（Macは⌥⌘T）で切り替えます。隠している間は、タイトルバーに本の名前と今の章を表示します。</li>
+        <li>本の一覧で、本ごとに「続きから読む」と「最初から読む」を選べるようにしました。続きのページと、最後に読んだ本も分かります。</li>
+        <li>目次の一番上に、読んでいる本の題名を表示するようにしました。</li>
+      </ul>
+      <h4>場所の変更</h4>
+      <table>
+        <tr><th scope="col">項目</th><th scope="col">1.0.0</th><th scope="col">1.1.0</th></tr>
+        <tr><td>メニュー（Windows）</td><td>ウィンドウの上に並んだ「ファイル」「編集」など</td><td>タイトルバーの左の、横線が3本のボタン。AltかF10でも開く</td></tr>
+        <tr><td>「前面固定」</td><td>ツールバーの右</td><td>タイトルバーの右の、ピンのアイコン</td></tr>
+        <tr><td>「新しいバージョンがあります」</td><td>ツールバーの右</td><td>タイトルバーの右</td></tr>
+        <tr><td>本の「読む」</td><td>本ごとに1つ</td><td>「続きから読む」と「最初から読む」</td></tr>
+        <tr><td>一番上の「続きから読む」</td><td>本の一覧の一番上</td><td>本ごとの「続きから読む」。最後に読んだ本には印が付く</td></tr>
+        <tr><td>「開発者ツール」</td><td>メニューの「表示」</td><td>メニューから削除。F12（Macは⌥⌘I）で開く</td></tr>
+      </table>
+      <h4>見た目</h4>
+      <ul>
+        <li>本の一覧を、表紙を並べた本棚の見た目にしました。表紙を押しても、本を開けます。</li>
+        <li>ボタンやリンクの色を、アプリのアイコンと同じ赤に変えました。</li>
+        <li>目次とブックマークの一覧の背景を、本文より少し濃くしました。</li>
+        <li>ポインターを乗せたときに出るボタンの名前を、ボタンのすぐ下に表示するようにしました。</li>
+      </ul>
+      <h4>同梱する本</h4>
+      <p>本を2冊から6冊に増やし、1.0.0に入っていた2冊を新しい版にしました。</p>
+      <ul>
+        <li>はじめてのRPG制作 1.2.1（「RPGツクールMZ 非公式マニュアル」から題名を変えました。RPGツクールMZの画面の図を含みます）</li>
+        <li>RPGはなぜ面白いのか 1.2.2</li>
+        <li>マップ構築ガイド 1.0.0（新しく入れた本）</li>
+        <li>シナリオ構築ガイド 1.0.0（新しく入れた本）</li>
+        <li>戦闘バランス設計ガイド 1.0.0（新しく入れた本）</li>
+        <li>制作進行ガイド 1.0.0（新しく入れた本）</li>
+      </ul>
+      <p>1.0.0の設定とブックマークは、そのまま使えます。</p>
+    </details>
+    <details>
+      <summary>1.0.0（2026年12月19日）</summary>
+      <p>最初の公開です。</p>
+      <h4>アプリ</h4>
+      <ul>
+        <li>同梱する本を読めるようにしました。目次、「前の章」「次の章」、本の中のリンクで移動できます。リンクで移動した後は、「戻る」で元の場所へ戻れます。</li>
+        <li>すべての本、または今の本から、言葉を探せるようにしました。ひらがなとカタカナ、全角と半角、大文字と小文字は、同じ文字として探します。</li>
+        <li>節ごとにブックマークを付けられるようにしました。アプリを閉じても、最後に読んでいた場所から続きを読めます。</li>
+        <li>夜間モード、本文の文字の大きさ・行間・文字間隔の調整、ツクールMZより手前に表示し続ける「前面固定」を追加しました。</li>
+        <li>新しいバージョンが出たことを、アプリの中で知らせるようにしました。設定で止められます。</li>
+        <li>メニューの「ヘルプ」に、使い方の本、ショートカットキーの一覧、要望・不具合を送るリンク、配布ページを開くリンクを追加しました。</li>
+      </ul>
+      <h4>同梱する本</h4>
+      <ul>
+        <li>RPGはなぜ面白いのか 1.1.0</li>
+        <li>RPGツクールMZ 非公式マニュアル 1.0.0（RPGツクールMZの画面の図を含みます）</li>
+      </ul>
+    </details>
   </div>
 
   <h2 id="feedback">要望・不具合</h2>
@@ -226,7 +347,7 @@
 
   <footer>
     <p>本ソフトはRPGツクールMZの公式製品ではありません。</p>
-    <p>アプリ: MITライセンス。入っている本: CC BY 4.0。</p>
+    <p>アプリ: MITライセンス。本: CC BY 4.0。</p>
     <p>作者: パッキャラマド</p>
     <p>© 2026 パッキャラマド</p>
   </footer>
